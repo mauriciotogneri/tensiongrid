@@ -1,4 +1,26 @@
 /* ============================================
+   Fonts (self-hosted, latin subset, SIL OFL 1.1)
+   ============================================ */
+
+/* Orbitron variable font covering all used weights */
+@font-face {
+    font-family: 'Orbitron';
+    font-style: normal;
+    font-weight: 400 900;
+    font-display: swap;
+    src: url('../fonts/orbitron.woff2') format('woff2');
+}
+
+/* Share Tech Mono for labels and body text */
+@font-face {
+    font-family: 'Share Tech Mono';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/share_tech_mono.woff2') format('woff2');
+}
+
+/* ============================================
    CSS Variables & Base Reset
    ============================================ */
 

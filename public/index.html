@@ -16,9 +16,8 @@
     <meta name="description" content="Tension Grid - A retro-futuristic arcade game">
     <meta name="theme-color" content="#0a0a0f">
     <link rel="icon" type="image/png" href="img/ico/favicon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/share_tech_mono.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -346,47 +345,47 @@
 
     </main>
 
-    <!-- Scripts in dependency order -->
-    <script src="js/main/constants.js"></script>
-    <script src="js/io/error_notifier.js"></script>
-    <script src="js/io/local_storage.js"></script>
-    <script src="js/engine/vector2.js"></script>
-    <script src="js/engine/grid.js"></script>
-    <script src="js/ui/camera.js"></script>
-    <script src="js/io/input_manager.js"></script>
-    <script src="js/effects/effect.js"></script>
-    <script src="js/effects/effect_types.js"></script>
-    <script src="js/effects/effect_manager.js"></script>
-    <script src="js/helpers/analytics.js"></script>
-    <script src="js/helpers/wake_trail.js"></script>
-    <script src="js/helpers/intermittent_state.js"></script>
-    <script src="js/helpers/grid_movement.js"></script>
-    <script src="js/helpers/particle_explosion.js"></script>
-    <script src="js/engine/player.js"></script>
-    <script src="js/animations/player_explosion_animation.js"></script>
-    <script src="js/animations/player_wrap_animation.js"></script>
-    <script src="js/animations/player_exit_animation.js"></script>
-    <script src="js/animations/collection_wave_animation.js"></script>
-    <script src="js/animations/mine_explosion_animation.js"></script>
-    <script src="js/engine/power.js"></script>
-    <script src="js/engine/exit.js"></script>
-    <script src="js/engine/switch.js"></script>
-    <script src="js/engine/wall.js"></script>
-    <script src="js/engine/portal.js"></script>
-    <script src="js/enemies/enemy_bullet.js"></script>
-    <script src="js/enemies/enemy_laser.js"></script>
-    <script src="js/enemies/enemy_trap.js"></script>
-    <script src="js/enemies/enemy_mine.js"></script>
-    <script src="js/enemies/enemy_shooter.js"></script>
-    <script src="js/enemies/enemy_patrol.js"></script>
-    <script src="js/enemies/enemy_follower.js"></script>
-    <script src="js/io/audio_manager.js"></script>
-    <script src="js/enemies/enemy_manager.js"></script>
-    <script src="js/engine/collision.js"></script>
-    <script src="js/ui/renderer.js"></script>
-    <script src="js/io/ui_manager.js"></script>
-    <script src="js/ui/screen.js"></script>
-    <script src="js/engine/game.js"></script>
-    <script src="js/main/main.js"></script>
+    <!-- Scripts in dependency order (deferred: run in this order after parsing) -->
+    <script defer src="js/main/constants.js"></script>
+    <script defer src="js/io/error_notifier.js"></script>
+    <script defer src="js/io/local_storage.js"></script>
+    <script defer src="js/engine/vector2.js"></script>
+    <script defer src="js/engine/grid.js"></script>
+    <script defer src="js/ui/camera.js"></script>
+    <script defer src="js/io/input_manager.js"></script>
+    <script defer src="js/effects/effect.js"></script>
+    <script defer src="js/effects/effect_types.js"></script>
+    <script defer src="js/effects/effect_manager.js"></script>
+    <script defer src="js/helpers/analytics.js"></script>
+    <script defer src="js/helpers/wake_trail.js"></script>
+    <script defer src="js/helpers/intermittent_state.js"></script>
+    <script defer src="js/helpers/grid_movement.js"></script>
+    <script defer src="js/helpers/particle_explosion.js"></script>
+    <script defer src="js/engine/player.js"></script>
+    <script defer src="js/animations/player_explosion_animation.js"></script>
+    <script defer src="js/animations/player_wrap_animation.js"></script>
+    <script defer src="js/animations/player_exit_animation.js"></script>
+    <script defer src="js/animations/collection_wave_animation.js"></script>
+    <script defer src="js/animations/mine_explosion_animation.js"></script>
+    <script defer src="js/engine/power.js"></script>
+    <script defer src="js/engine/exit.js"></script>
+    <script defer src="js/engine/switch.js"></script>
+    <script defer src="js/engine/wall.js"></script>
+    <script defer src="js/engine/portal.js"></script>
+    <script defer src="js/enemies/enemy_bullet.js"></script>
+    <script defer src="js/enemies/enemy_laser.js"></script>
+    <script defer src="js/enemies/enemy_trap.js"></script>
+    <script defer src="js/enemies/enemy_mine.js"></script>
+    <script defer src="js/enemies/enemy_shooter.js"></script>
+    <script defer src="js/enemies/enemy_patrol.js"></script>
+    <script defer src="js/enemies/enemy_follower.js"></script>
+    <script defer src="js/io/audio_manager.js"></script>
+    <script defer src="js/enemies/enemy_manager.js"></script>
+    <script defer src="js/engine/collision.js"></script>
+    <script defer src="js/ui/renderer.js"></script>
+    <script defer src="js/io/ui_manager.js"></script>
+    <script defer src="js/ui/screen.js"></script>
+    <script defer src="js/engine/game.js"></script>
+    <script defer src="js/main/main.js"></script>
 </body>
 </html>

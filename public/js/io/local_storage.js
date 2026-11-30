@@ -5,6 +5,13 @@
  */
 class LocalStorage {
     /**
+     * Create the storage helper.
+     */
+    constructor() {
+        this.preloadedLevels = new Set() // Level numbers already requested by preloadLevel
+    }
+
+    /**
      * Safe wrapper for localStorage.getItem.
      * Returns null if localStorage is unavailable.
      * @param {string} key - Storage key
@@ -192,13 +199,15 @@ class LocalStorage {
 
     /**
      * Preload a level's JSON file into browser cache.
+     * Each level is requested at most once per session.
      * @param {number} level - Level number to preload
      */
     preloadLevel(level) {
-        if (level < 1 || level > Constants.game.totalLevels) {
+        if (level < 1 || level > Constants.game.totalLevels || this.preloadedLevels.has(level)) {
             return
         }
 
+        this.preloadedLevels.add(level)
         const path = this.getLevelPath(level)
         fetch(path).catch((_) => {
             // Ignore errors during preloading

@@ -14,8 +14,8 @@ Cyberpunk/neon aesthetic with these design elements:
 
 ### Typography
 
-- **Orbitron** (Google Fonts) - Title, HUD values (futuristic sans-serif)
-- **Share Tech Mono** - HUD labels (monospace)
+- **Orbitron** (self-hosted in `fonts/`, SIL OFL 1.1) - Title, HUD values (futuristic sans-serif)
+- **Share Tech Mono** (self-hosted in `fonts/`, SIL OFL 1.1) - HUD labels (monospace)
 
 ### Visual Effects
 
@@ -146,10 +146,10 @@ Cyberpunk/neon aesthetic with these design elements:
 - `setGlowEnabled(enabled)` - Set glow enabled state
 - `hasCurrentLevel()` - Check if current game level exists
 - `getCurrentLevel()` - Get current game level (highest completed + 1)
-- `setCurrentLevel(level)` - Set current game level, preloads next level
+- `setCurrentLevel(level)` - Set current game level
 - `isLevelUnlocked(level)` - Check if level is unlocked (level <= currentLevel)
 - `getLevelPath(level)` - Build level file path from level number
-- `preloadLevel(level)` - Preload level JSON into browser cache
+- `preloadLevel(level)` - Preload level JSON into browser cache (each level at most once per session)
 - `getStars(levelId)` - Get best star count for a level (0 if none saved)
 - `setStars(levelId, stars)` - Save star count (only if better than existing)
 - `clearStars()` - Clear all saved star data (called on reset progress)

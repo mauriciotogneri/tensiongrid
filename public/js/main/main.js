@@ -575,9 +575,9 @@
     function handleMoreGamesMenuAction(action) {
         audioManager.playSound(Constants.audio.sounds.menuSelect)
         if (action === Constants.actions.moreGames.tensionTunnel) {
-            window.open(Constants.urls.tensionTunnel, '_blank')
+            window.open(Constants.urls.tensionTunnel, '_blank', 'noopener')
         } else if (action === Constants.actions.moreGames.hextrategic) {
-            window.open(Constants.urls.hextrategic, '_blank')
+            window.open(Constants.urls.hextrategic, '_blank', 'noopener')
         }
     }
 

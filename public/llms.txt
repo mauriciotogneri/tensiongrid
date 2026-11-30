@@ -1,0 +1,14 @@
+# Tension Grid
+
+> Tension Grid is a free retro-futuristic arcade game that runs in the browser. The player moves node by node across a neon grid, dodging bullets, lasers, traps, mines, turrets, patrols and followers to reach the exit of each level.
+
+The game is a static HTML5 canvas page with no account or sign-in. It plays with a keyboard (arrow keys or WASD) or with touch swipes on mobile.
+
+## Play
+
+- [Tension Grid](https://tensiongrid.com/): play the game in the browser
+
+## More games
+
+- [Tension Tunnel](https://tensiontunnel.com): another game by the same developer
+- [Hextrategic](https://hextrategic.com): another game by the same developer
