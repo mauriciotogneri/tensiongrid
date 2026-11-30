@@ -605,25 +605,25 @@ const Constants = {
     // ==========================================
     audio: {
         sounds: {
-            shooterTurn: 'audio/sound/shooter_turn.wav',         // Turret rotation sound effect
-            shooterShot: 'audio/sound/shooter_shot.wav',         // Turret firing sound effect
-            explosionMine: 'audio/sound/explosion_mine.wav',     // Mine detonation sound effect
-            mineAlarm: 'audio/sound/mine_alarm.wav',             // Mine trigger alarm sound effect
-            menuChange: 'audio/sound/menu_change.wav',           // Menu navigation sound effect
-            menuSelect: 'audio/sound/menu_select.wav',           // Menu button selection sound effect
-            audioToggle: 'audio/sound/audio_toggle.wav',         // Audio switch toggle sound effect
-            closeScreen: 'audio/sound/close_screen.wav',         // Menu/screen close sound effect
-            pauseMenu: 'audio/sound/pause_menu.wav',             // Pause menu open sound effect
-            explosionPlayer: 'audio/sound/explosion_player.wav', // Player death sound effect
-            powerUp: 'audio/sound/power_up.wav',                 // Power-up collection sound effect
-            powerDown: 'audio/sound/power_down.wav',             // Power-down collection sound effect
-            powerExpired: 'audio/sound/power_expired.wav',       // Power-up expiration sound effect
-            shieldBreak: 'audio/sound/shield_break.wav',         // Shield break sound effect
-            wrapAround: 'audio/sound/wrap_around.wav',           // Grid wrap teleport sound effect
-            switchCollected: 'audio/sound/switch_collected.wav', // Switch collection sound effect
-            exitOpen: 'audio/sound/exit_open.wav',               // Exit open touch sound effect
-            exitClosed: 'audio/sound/exit_closed.wav',           // Exit closed touch sound effect
-            levelFinished: 'audio/sound/level_finished.wav'      // Level completion sound effect
+            shooterTurn: 'audio/sound/shooter_turn.mp3',         // Turret rotation sound effect
+            shooterShot: 'audio/sound/shooter_shot.mp3',         // Turret firing sound effect
+            explosionMine: 'audio/sound/explosion_mine.mp3',     // Mine detonation sound effect
+            mineAlarm: 'audio/sound/mine_alarm.mp3',             // Mine trigger alarm sound effect
+            menuChange: 'audio/sound/menu_change.mp3',           // Menu navigation sound effect
+            menuSelect: 'audio/sound/menu_select.mp3',           // Menu button selection sound effect
+            audioToggle: 'audio/sound/audio_toggle.mp3',         // Audio switch toggle sound effect
+            closeScreen: 'audio/sound/close_screen.mp3',         // Menu/screen close sound effect
+            pauseMenu: 'audio/sound/pause_menu.mp3',             // Pause menu open sound effect
+            explosionPlayer: 'audio/sound/explosion_player.mp3', // Player death sound effect
+            powerUp: 'audio/sound/power_up.mp3',                 // Power-up collection sound effect
+            powerDown: 'audio/sound/power_down.mp3',             // Power-down collection sound effect
+            powerExpired: 'audio/sound/power_expired.mp3',       // Power-up expiration sound effect
+            shieldBreak: 'audio/sound/shield_break.mp3',         // Shield break sound effect
+            wrapAround: 'audio/sound/wrap_around.mp3',           // Grid wrap teleport sound effect
+            switchCollected: 'audio/sound/switch_collected.mp3', // Switch collection sound effect
+            exitOpen: 'audio/sound/exit_open.mp3',               // Exit open touch sound effect
+            exitClosed: 'audio/sound/exit_closed.mp3',           // Exit closed touch sound effect
+            levelFinished: 'audio/sound/level_finished.mp3'      // Level completion sound effect
         },
         music: {
             menu: {

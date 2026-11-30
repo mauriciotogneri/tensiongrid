@@ -67,7 +67,7 @@ Cyberpunk/neon aesthetic with these design elements:
 - `game.animations.spawnWarning`: particle count (10), particle size (3px), spawn radius (35px), duration (400ms) - converging particles before bullet spawn
 - `game.animations.wakeTrail`: fast profile (buildRate 0.05, trailDistance 60, fadeRate 0.004), slow profile (buildRate 0.005, trailDistance 50, fadeRate 0) - wake trail effect behind moving entities
 - `audio.sounds`: paths to sound effect files (shooterTurn, menuChange, menuSelect, switchCollected, etc.)
-- `audio.music`: paths to music files (mainMenu)
+- `audio.music`: music track configs with path and volume (menu, game)
 - `actions.home`: menu actions (gym, continue, levels, custom, settings, about)
 - `actions.custom`: custom screen actions (download, upload)
 - `actions.about`: about screen actions (changelog, moreGames, feedback)
@@ -75,7 +75,7 @@ Cyberpunk/neon aesthetic with these design elements:
 - `actions.resetDialog`: reset confirmation dialog actions (yes, no)
 - `urls`: external game URLs (tensionTunnel, hextrategic)
 - `stars.count`: total star tiers per level (3)
-- `storage`: localStorage key names (audioEnabled, scanlinesEnabled, glowEnabled, currentLevel, starsPrefix)
+- `storage`: localStorage key names (settingsAudioEnabled, settingsScanlinesEnabled, settingsGlowEnabled, gameCurrentLevel, starsPrefix)
 - `changelog.scrollStep`: pixels per arrow key scroll per frame (40px)
 - `screens`: screen name constants (home, game, levels, custom, settings, about, moreGames, changelog)
 - `swipe.minDistance`: minimum swipe distance in pixels (30px)
@@ -384,8 +384,8 @@ Cyberpunk/neon aesthetic with these design elements:
 - Persists toggle state to localStorage (defaults to enabled)
 - Clones audio elements to allow overlapping playback
 - Unlocks audio playback on user interaction (click/key/touch) with retry until successful (browser autoplay policies)
-- `playSound(soundKey)` - Play sound by key if audio enabled
-- `playMusic(musicKey)` - Play looping background music (skips if same track already playing)
+- `playSound(soundPath)` - Play sound by its path from Constants.audio.sounds if audio enabled
+- `playMusic(config)` - Play looping background music from a Constants.audio.music config (skips if same track already playing)
 - `stopMusic()` - Stop and reset current background music
 
 **EnemyManager** (`js/enemies/enemy_manager.js`) - Spawning and lifecycle:
